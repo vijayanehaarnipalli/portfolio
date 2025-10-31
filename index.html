@@ -3,12 +3,212 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arnipalli Vijaya Neha | Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+  <title> Portfolio</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(90deg, #2196f3, #249294);
+      color: white;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid white;
+      object-fit: cover;
+      margin-bottom: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.1);
+    }
+
+    header h1 {
+      font-size: 2.3em;
+      letter-spacing: 1px;
+    }
+
+    header .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      color: #2196f3;
+      background: white;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    header .btn:hover {
+      background: #f8bbd0;
+      color: #fff;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 25px;
+      color: #8d7d82;
+      font-size: 2em;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #2196f3;
+      margin: 8px auto;
+      border-radius: 2px;
+    }
+
+    /* About Section */
+    #about p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1em;
+      line-height: 1.7;
+      color: #555;
+      animation: slideUp 1s ease;
+    }
+
+    /* Skills Section */
+    #skills ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      animation: fadeIn 1s ease;
+    }
+
+    #skills li {
+      background: white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      font-weight: bold;
+      color: #2196f3;
+      transition: transform 0.3s ease;
+    }
+
+    #skills li:hover {
+      transform: scale(1.1);
+    }
+
+    /* Education Section */
+    .edu-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .edu-box {
+      background: white;
+      padding: 20px;
+      width: 250px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.4s ease;
+    }
+
+    .edu-box:hover {
+      transform: translateY(-10px);
+    }
+
+    .edu-box h3 {
+      color: #2196f3;
+    }
+
+    /* Certificates Section */
+    .cert-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .cert-gallery img {
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .cert-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Projects Section */
+    .project-card {
+      background: white;
+      margin: 15px auto;
+      padding: 20px;
+      width: 80%;
+      max-width: 600px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: 0.4s ease;
+    }
+
+    .project-card:hover {
+      transform: scale(1.03);
+    }
+
+    /* Contact Section */
+    #contact a {
+      color: #2196f3;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #f8bbd0;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
 </head>
 <body>
 
   <header>
+    <img src="vijju.jpeg" alt="A. Vijaya Neha">
     <h1>Arnipalli Vijaya Neha</h1>
     <a href="#contact" class="btn">Contact Me</a>
   </header>
@@ -16,9 +216,9 @@
   <section id="about">
     <h2>About Me</h2>
     <p>
-      Hi! I'm <strong>A. Vijaya Neha</strong>, a passionate tech student currently pursuing 
-      <strong>B.Tech 3rd Year in IT</strong> at <strong>Vignan Institute of Technology and Science</strong>.
-      I love building creative and practical solutions using code. I am a tech enthusiast, learner, and dreamer exploring the world of programming and design. Currently pursuing my B.Tech in IT at Vignan Institute of Technology and Science, I enjoy building interactive web pages, writing efficient code, and bringing ideas to life through technology.
+      Hello! I'm <strong>A. Vijaya Neha</strong>, a passionate tech enthusiast exploring the world of programming and design. 
+      I love transforming ideas into digital experiences through coding and creativity. 
+      I’m skilled in <strong>Python, Java, C, HTML & CSS</strong> and always eager to learn and innovate.
     </p>
   </section>
 
@@ -33,27 +233,57 @@
     </ul>
   </section>
 
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu-container">
+      <div class="edu-box">
+        <h3>B.Tech </h3>
+        <p>Vignan Institute of Technology and Science</p>
+        <p>2023-2027<strong> CGPA- 9.1</strong></p>
+      </div>
+      <div class="edu-box">
+        <h3>Intermediate</h3>
+        <p>Sri Gayathri Junior College</p>
+        <p>2021-2023<strong>Percentage: 93%</strong></p>
+      </div>
+      <div class="edu-box">
+        <h3>SSC</h3>
+        <p>Loyola Model High School</p>
+        <p>passed out - 2021<strong> CGPA- 10</strong></p>
+      </div>
+    </div>
+  </section>
+
   <section id="projects">
     <h2>Projects</h2>
     <div class="project-card">
-      <h3>SUS selfdrives Website</h3>
-      <p>Self Drives Website is a clean, responsive platform showcasing a range of self-drive rental cars with images, details, and pricing.</p>
+      <h3>SUS Selfdrives Website</h3>
+      <p>A responsive platform showcasing a range of self-drive rental cars with images, details, and pricing.</p>
     </div>
     <div class="project-card">
-      <h3>1M1B project internship</h3>
-      <p>Completed an internship project on “Smart Rainwater Harvesting System”, developing an automated water collection and management solution using sensors and IoT technology to optimize water usage and conservation .</p>
+      <h3>1M1B Internship Project</h3>
+      <p>Developed a Smart Rainwater Harvesting System using IoT to optimize water usage and conservation.</p>
     </div>
     <div class="project-card">
-      <h3>Portfolio Website</h3>
-      <p>Designed and developed my own responsive portfolio using HTML, CSS, and JavaScript.</p>
+      <h3>Personal Portfolio</h3>
+      <p>Designed and developed my own responsive portfolio using HTML, CSS, and modern design techniques.</p>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2>Certifications</h2>
+    <div class="cert-gallery">
+      <img src="certificate1.jpeg" alt="Hackathon">
+      <img src="certificate2.jpeg" alt="Internship">
+      <img src="certificate3.jpeg" alt="NPTEL">
     </div>
   </section>
 
   <section id="contact">
     <h2>Contact</h2>
-    <p>Email: <a href="vijayanehaarnipalli@gmail.com"> vijayanehaarnipalli@gmail.com</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/arnipalli-vijaya-neha-5445b2366?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">Arnipalli Vijaya Neha</a></p>
-    <p>GitHub: <a href="https://github.com/vijayanehaarnipalli" target="_blank"> vijayanehaarnipalli</a></p>
+    <p>Email: <a href="mailto:vijayanehaarnipalli@gmail.com">vijayanehaarnipalli@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/arnipalli-vijaya-neha-5445b2366" target="_blank">Arnipalli Vijaya Neha</a></p>
+    <p>GitHub: <a href="https://github.com/vijayanehaarnipalli" target="_blank">vijayanehaarnipalli</a></p>
   </section>
 
   <footer>
